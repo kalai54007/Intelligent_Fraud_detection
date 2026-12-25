@@ -1,0 +1,13 @@
+model,settings,threshold,precision,recall,F1,PR_AUC,FPR,TN,FP,FN,TP
+Extra Trees,"ExtraTreesClassifier(class_weight='balanced', n_jobs=2, random_state=42)",0.34,0.9545454545454546,0.7368421052631579,0.8316831683168316,0.7706834121070016,3.528083545018346e-05,56686,2,15,42
+Extra Trees,"ExtraTreesClassifier(class_weight='balanced', min_samples_leaf=4, n_jobs=2,
+                     random_state=42)",0.6175351999979378,0.9111111111111111,0.7192982456140351,0.803921568627451,0.7652351871909043,7.056167090036692e-05,56684,4,16,41
+Logistic Regression,"LogisticRegression(C=1, class_weight='balanced', max_iter=1000, random_state=42)",0.9999846814948007,0.8837209302325582,0.6666666666666666,0.76,0.751660738489662,8.820208862545865e-05,56683,5,19,38
+Decision Tree,"DecisionTreeClassifier(class_weight='balanced', max_depth=10,
+                       min_samples_leaf=5, random_state=42)",0.9987341400088181,0.8163265306122449,0.7017543859649122,0.7547169811320755,0.6481320829419503,0.00015876375952582556,56679,9,17,40
+Logistic Regression,"LogisticRegression(C=0.01, class_weight='balanced', max_iter=1000,
+                   random_state=42)",0.9999878967012562,0.8974358974358975,0.6140350877192983,0.7291666666666666,0.7241913466394782,7.056167090036692e-05,56684,4,22,35
+Decision Tree,"DecisionTreeClassifier(class_weight='balanced', max_depth=5, min_samples_leaf=5,
+                       random_state=42)",0.9990158688335576,0.6029411764705882,0.7192982456140351,0.656,0.604205484072593,0.00047629127857747673,56661,27,16,41
+Isolation Forest,"IsolationForest(max_samples=1024, n_jobs=2, random_state=42)",0.7747016698369239,0.0,0.0,0.0,0.027508600297665255,0.0,56688,0,57,0
+Isolation Forest,"IsolationForest(max_samples=256, n_jobs=2, random_state=42)",0.7482208832518554,0.0,0.0,0.0,0.02160105997068458,0.0,56688,0,57,0
